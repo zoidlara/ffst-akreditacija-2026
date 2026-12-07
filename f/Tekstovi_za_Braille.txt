@@ -1,0 +1,64 @@
+FILOZOFSKI FAKULTET U SPLITU – TEKSTOVI ZA NATPISE I PUTOKAZE
+
+Prijepis na Brailleovo pismo izrađuje izrađivač. Ovdje je tekst koji treba prepisati.
+
+A) NATPISI PROSTORIJA (34 kom, 240 × 200 mm)
+   br. | hrvatski naziv (reljef) | engleski naziv (tisak) | tekst za Brailleovo pismo
+    1. | Predavaonica 1 | Lecture Hall | Predavaonica 1
+    2. | Predavaonica 2 | Lecture Hall | Predavaonica 2
+    3. | Predavaonica 3 | Lecture Hall | Predavaonica 3
+    4. | Predavaonica 4 | Lecture Hall | Predavaonica 4
+    5. | Predavaonica 5 | Lecture Hall | Predavaonica 5
+    6. | Predavaonica 6 | Lecture Hall | Predavaonica 6
+    7. | Predavaonica 7 | Lecture Hall | Predavaonica 7
+    8. | Predavaonica 8 | Lecture Hall | Predavaonica 8
+    9. | Predavaonica 9 | Lecture Hall | Predavaonica 9
+   10. | Predavaonica 10 | Lecture Hall | Predavaonica 10
+   11. | Predavaonica 11 | Lecture Hall | Predavaonica 11
+   12. | Predavaonica 12 | Lecture Hall | Predavaonica 12
+   13. | Predavaonica 13 | Lecture Hall | Predavaonica 13
+   14. | Predavaonica 14 | Lecture Hall | Predavaonica 14
+   15. | Predavaonica 15 | Lecture Hall | Predavaonica 15
+   16. | Predavaonica 16 | Lecture Hall | Predavaonica 16
+   17. | Predavaonica 17 | Lecture Hall | Predavaonica 17
+   18. | Predavaonica 18 | Lecture Hall | Predavaonica 18
+   19. | Predavaonica 19 | Lecture Hall | Predavaonica 19
+   20. | Predavaonica 20 | Lecture Hall | Predavaonica 20
+   21. | Predavaonica 21 | Lecture Hall | Predavaonica 21
+   22. | Predavaonica 22 | Lecture Hall | Predavaonica 22
+   23. | Predavaonica 23 | Lecture Hall | Predavaonica 23
+   24. | Predavaonica 24 | Lecture Hall | Predavaonica 24
+   25. | Predavaonica 25 | Lecture Hall | Predavaonica 25
+   26. | Predavaonica 26 | Lecture Hall | Predavaonica 26
+   27. | Predavaonica 27 | Lecture Hall | Predavaonica 27
+   28. | Predavaonica 28 | Lecture Hall | Predavaonica 28
+   29. | Predavaonica 29 | Lecture Hall | Predavaonica 29
+   30. | Velika dvorana Marko Marulić | Grand Hall Marko Marulić | Velika dvorana Marko Marulić
+   31. | Protokol – Pisarnica | Protocol Office | Protokol – Pisarnica
+   32. | Studentska služba | Student Office | Studentska služba
+   33. | Knjižnica | Library | Knjižnica
+   34. | Savjetovalište za studente | Student Counseling Center | Savjetovalište za studente
+
+B) PUTOKAZI (5 kom; Brailleovo pismo na svakoj ploči odredišta, uz reljefnu strelicu)
+   Putokaz 1:
+      – Dekanat | Dean's Office | 1. kat · zapad / 1st floor · West | Braille: Dekanat, desno, pa gore
+      – Uredi 201–235 | Offices | 1. kat · zapad / 1st floor · West | Braille: Uredi 201–235, desno, pa gore
+      – Uredi 300–328 | Offices | 2. kat / 2nd floor | Braille: Uredi 300–328, desno, pa gore
+      – Stručne službe | Administration · International Students | 1. kat · istok / 1st floor · East | Braille: Stručne službe, desno, pa gore
+   Putokaz 2:
+      – Predavaonice P1–13 | Lecture Halls | Prizemlje II / Ground floor II | Braille: Predavaonice P1–13, lijevo
+      – Knjižnica | Library | Prizemlje II / Ground floor II | Braille: Knjižnica, lijevo
+      – Uredi 111–125 | Offices | Prizemlje II / Ground floor II | Braille: Uredi 111–125, lijevo
+   Putokaz 3:
+      – Uredi 300–316 | Offices | 2. kat / 2nd floor | Braille: Uredi 300–316, desno
+      – Uredi 326–328 | Offices | 2. kat / 2nd floor | Braille: Uredi 326–328, desno, pa dolje
+      – Stručne službe | Administration · International Students | 1. kat · istok / 1st floor · East | Braille: Stručne službe, desno, pa dolje
+   Putokaz 4:
+      – Uredi 300–328 | Offices | 2. kat / 2nd floor | Braille: Uredi 300–328, desno, pa gore
+      – Stručne službe | Administration · International Students | 1. kat · istok / 1st floor · East | Braille: Stručne službe, desno, pa gore
+   Putokaz 5:
+      – Dekanat | Dean's Office | 1. kat · zapad / 1st floor · West | Braille: Dekanat, desno
+      – Uredi 201–235 | Offices | 1. kat · zapad / 1st floor · West | Braille: Uredi 201–235, desno
+
+Strelica uz svako odredište izvedena je reljefno, u istom smjeru kao velika strelica na ploči.
+Formati, boje i položaji su u PDF-ovima; izvedbu rado prilagođavamo Vašoj tehnologiji.
