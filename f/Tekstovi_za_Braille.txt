@@ -2,7 +2,7 @@ FILOZOFSKI FAKULTET U SPLITU – TEKSTOVI ZA NATPISE I PUTOKAZE
 
 Prijepis na Brailleovo pismo izrađuje izrađivač. Ovdje je tekst koji treba prepisati.
 
-A) NATPISI PROSTORIJA (34 kom, 240 × 200 mm)
+A) NATPISI PROSTORIJA (34 kom, jedna ploča 270 × 230 mm)
    br. | hrvatski naziv (reljef) | engleski naziv (tisak) | tekst za Brailleovo pismo
     1. | Predavaonica 1 | Lecture Hall | Predavaonica 1
     2. | Predavaonica 2 | Lecture Hall | Predavaonica 2
@@ -39,7 +39,7 @@ A) NATPISI PROSTORIJA (34 kom, 240 × 200 mm)
    33. | Knjižnica | Library | Knjižnica
    34. | Savjetovalište za studente | Student Counseling Center | Savjetovalište za studente
 
-B) PUTOKAZI (5 kom; Brailleovo pismo na svakoj ploči odredišta, uz reljefnu strelicu)
+B) PUTOKAZI (5 kom, prednje ploče 415 mm; Brailleovo pismo na svakoj ploči odredišta, uz reljefnu strelicu)
    Putokaz 1:
       – Dekanat | Dean's Office | 1. kat · zapad / 1st floor · West | Braille: Dekanat, desno, pa gore
       – Uredi 201–235 | Offices | 1. kat · zapad / 1st floor · West | Braille: Uredi 201–235, desno, pa gore
@@ -61,4 +61,5 @@ B) PUTOKAZI (5 kom; Brailleovo pismo na svakoj ploči odredišta, uz reljefnu st
       – Uredi 201–235 | Offices | 1. kat · zapad / 1st floor · West | Braille: Uredi 201–235, desno
 
 Strelica uz svako odredište izvedena je reljefno, u istom smjeru kao velika strelica na ploči.
+Montaža: gornji rub natpisa i putokaza (stražnje ploče) na oko 1700 mm od poda, tako da je Brailleovo pismo na dohvat ruke.
 Formati, boje i položaji su u PDF-ovima; izvedbu rado prilagođavamo Vašoj tehnologiji.
